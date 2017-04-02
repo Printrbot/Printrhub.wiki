@@ -1,5 +1,9 @@
 Printrboard hosts an ESP8266 module. Its firmware can be updated using the provided FTDI header located at the top left corner of the PCB.
 
+As the following text references signals and pins have a look at this image which shows where the signals could can be found on the board.
+
+![](https://github.com/Printrbot/Printrhub/blob/master/Signals.png)
+
 ## Requirements for a successful flash update
 
 * Board must be powered with enough current (500 mA, better 1A)
