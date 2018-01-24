@@ -46,7 +46,7 @@ The project should successfully be compiled now.
 
 You have to attach the J-Link debug probe to your Printrhub Rev 0.2+. 
 
-![](https://www.segger.com/cms/admin/uploads/imageBox/JLink_Interface_Pinout_SWD.png)
+![](images/JLink_Interface_Pinout_SWD.png)
 
 * Pin 1: Connect to 3.3V on Printer expansion port or any other 3.3V supply pin.
 * Pin 7: Connect to ESP Pad (not GPIO!) 5 (Signal SWD_IO)
