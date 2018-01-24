@@ -5,7 +5,7 @@ From Rev 0.2 it's hard to debug Printrhub and it takes quite some time to flash 
 This software needs to be installed at the given location. If you choose to install them to another directory you'll have to adjust some settings, that are obvious though. It's expected that you use a Mac.
 
 ### Printrhub Rev 0.2+
-Any Printrhub from Rev 0.2 will do it as the SWD signals are exposed. From Rev 0.4 they are exposed via special test points, while on Rev 0.2 and Rev 0.3 some wires will be need to soldered on ESP pins, but there are large enough that it's simple and a quite robust connection.
+Any Printrhub from Rev 0.2 will do it as the SWD signals are exposed. From Rev 0.4 they are exposed via special test points, while on Rev 0.2 and Rev 0.3 some wires will be need to soldered on ESP pins, but they are large enough that it's simple and a quite robust connection.
 
 ### CLion
 You can download CLion as a free 30 day trial here: https://www.jetbrains.com/clion/. It's not cheap but very powerful, good looking and very fast. And whatever coding style you love, there is a style/template or plugin available.
