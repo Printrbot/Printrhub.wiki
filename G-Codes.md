@@ -64,10 +64,10 @@ Notes:
 | G0 Z5                     | Z Offset | Travel to: Z=5 |
 | G92 Z%f                   | Z Offset | Set the Z-axis origin, where %f = 5 - the z offset |
 | M100({_leds:2})           | Heat | LED On: red |
-| M100({he1st:%d})          | Heat bed | (optional, if enabled) Heat bed to specified temperature, where %d is the bed temperature |
-| M100({he1st:%d})          | Heat ext | Heat extruder to specified temperature, where %d is the material temperature |
-| M101 ({he1at:t})          | Wait bed | (optional, if enabled) Pause until bed target temperature is reached |
-| M101 ({he1at:t})          | Wait ext | Pause until extruder target temperature is reached |
+| *FIXME*        | Heat | (optional, if enabled) Heat bed to specified temperature, where %d is the bed temperature |
+| M100({he1st:%d})          | Heat | Heat extruder to specified temperature, where %d is the material temperature |
+| *FIXME*          | Heat | (optional, if enabled) Pause until bed target temperature is reached |
+| M101 ({he1at:t})          | Heat | Pause until extruder target temperature is reached |
 | G92 A0                    | Prime | Set the extruder's origin to 0 |
 | M100({_leds:1})           | Prime | LED On: white |
 | G0 X0 Y0 Z0.3             | Prime | Travel to: X=0 Y=0 Z=0.3 |
